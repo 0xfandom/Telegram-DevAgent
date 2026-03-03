@@ -1,0 +1,20 @@
+[project]
+name = "telegram-github-connection"
+version = "0.2.0"
+description = "Telegram bot that autonomously writes code and opens GitHub PRs via multi-agent AI pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "crewai[mcp]==1.9.3",
+    "crewai-tools[mcp]>=0.76.0",
+    "fastapi>=0.133.0",
+    "groq>=1.0.0",
+    "pygithub>=2.8.1",
+    "python-telegram-bot>=22.6",
+    "sentence-transformers>=5.2.3",
+    "uvicorn>=0.41.0",
+    "litellm>=1.75.3",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+    "httpx>=0.27.0",
+]
